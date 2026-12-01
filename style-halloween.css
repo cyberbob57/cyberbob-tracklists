@@ -1478,6 +1478,11 @@ header.top.hab-bandeau{margin-top:-18px!important;padding-top:40px!important;bor
 /* le cadre de l'en-tête monte lui-même jusqu'au bord de la page (CyberBob : « on voit par transparence le bord haut du cadre d'origine ») */
 /* même hauteur d'en-tête pour toutes les saisons à bannière (« uniformise ») ; le trait du haut du cadre traversait la bannière (« une démarcation ») */
 @media (max-width:640px){header.top.hab-bandeau{padding-top:22px!important}}
+/* 01/12/2026 (CyberBob : « mon avatar en haut est décalé, il devrait être devant la guirlande et avoir la même taille que sur l'original,
+   fais aussi ces changements sur les autres décors ») : la bannière et la guirlande font descendre tout l'en-tête ; le logo (avatar + nom)
+   remonte d'autant, passe DEVANT le décor, et l'avatar garde sa taille d'origine (rien ne la change). Toutes les saisons à bannière ou à guirlande. */
+header.top.hab-bandeau a.brand,header.top.hab-guirlande-on a.brand{position:relative;z-index:3;top:-17px}
+@media (max-width:640px){header.top.hab-bandeau a.brand,header.top.hab-guirlande-on a.brand{top:-8px}}
 @keyframes hab-lueur{0%,100%{filter:drop-shadow(0 0 6px rgba(255,200,80,.6))}50%{filter:drop-shadow(0 0 16px rgba(255,220,120,1))}}
 /* 24/11/2026 (habillage 10 000, CyberBob : « je vois pas de ballon ni de confettis ») : ces mouvements n'étaient écrits que dans le style
    d'UNE saison ; une autre qui s'en servait restait figée hors de l'écran (confettis de l'anniversaire, cœurs de la Saint-Valentin,
