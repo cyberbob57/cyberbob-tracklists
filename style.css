@@ -1455,3 +1455,78 @@ html body main .r-tete h2,html body main .tracks h2,html body main .r-plus-loin-
 html body main .art-txt h2,html body main .r-une-infos h2,html body main .mat-grille .materiel h2,html body main .r-lettre h2{font-family:"Orbitron",sans-serif!important;font-size:20px!important;line-height:1.3!important}
 @media (max-width:640px){html body main .r-tete h2,html body main .tracks h2,html body main .r-plus-loin-s h2,html body main .reponses h2,html body main .wrap>h2,html body main .rdv>h2{font-size:21px!important}
 html body main .art-txt h2,html body main .r-une-infos h2,html body main .mat-grille .materiel h2,html body main .r-lettre h2{font-size:16px!important}}
+
+/* 🎭 habillage de saison (hub_habillages.py) : décor fixe au-dessus des cartes (1), sous l'en-tête (20), jamais cliquable, coupé si moins d'animations */
+.hab{position:fixed;inset:0;z-index:10;pointer-events:none;overflow:hidden}
+/* Audit du 01/11 (A02) : un z-index sur .wrap enfermait l'en-tête (20) et le menu téléphone (70) sous le décor (10). Le contenu passe
+   au-dessus du fond (.sw, 0), le décor au-dessus du contenu, l'en-tête et les menus au-dessus du décor, tous comparés au niveau du body. */
+.wrap{position:static!important;z-index:auto!important}main#contenu,footer.site{position:relative;z-index:1}
+.hab i{position:absolute;display:block;will-change:transform;background:center/contain no-repeat}
+.hab .sol{position:absolute;left:0;right:0;bottom:6px;height:120px;pointer-events:none}
+.hab .sol i{bottom:0;width:120px;height:120px}.hab .sol i.g{left:1.5vw}.hab .sol i.d{right:1.5vw}
+@media (max-width:820px){.hab .sol{display:none}}   /* sur téléphone, la barre d'onglets du bas occupe cette place */
+header.top{position:relative}
+header.top .hab-coin{position:absolute;top:0;width:130px;height:130px;pointer-events:none;background:var(--hab-toile) 0 0/100% 100% no-repeat;opacity:.85}
+header.top .hab-coin.g{left:0}header.top .hab-coin.d{right:0;transform:scaleX(-1)}
+.btn.r-yt{position:relative;overflow:visible}
+/* 01/11, CyberBob : « je veux que le gâteau soit à côté de S'abonner, comme sur le téléphone » : l'objet de saison est posé à droite du
+   bouton « S'abonner à la chaîne », sur toutes les tailles d'écran (il a d'abord été au-dessus du bouton, puis au bout des chiffres) */
+.btn.r-yt{position:relative;overflow:visible}
+.hab-abonne{position:absolute;left:100%;top:50%;width:64px;height:64px;margin-left:10px;transform:translateY(-50%);background:center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6));animation:hab-lueur 2.6s ease-in-out infinite}
+header.top .hab-img{position:absolute;inset:0;z-index:-1;background:var(--hab-bandeau) center/cover no-repeat;opacity:.38;border-radius:inherit;pointer-events:none}
+header.top.hab-bandeau{margin-top:-18px!important;padding-top:40px!important;border-top:0!important;border-top-left-radius:0!important;border-top-right-radius:0!important}
+/* le cadre de l'en-tête monte lui-même jusqu'au bord de la page (CyberBob : « on voit par transparence le bord haut du cadre d'origine ») */
+/* même hauteur d'en-tête pour toutes les saisons à bannière (« uniformise ») ; le trait du haut du cadre traversait la bannière (« une démarcation ») */
+@media (max-width:640px){header.top.hab-bandeau{padding-top:22px!important}}
+@keyframes hab-lueur{0%,100%{filter:drop-shadow(0 0 6px rgba(255,200,80,.6))}50%{filter:drop-shadow(0 0 16px rgba(255,220,120,1))}}
+/* 24/11/2026 (habillage 10 000, CyberBob : « je vois pas de ballon ni de confettis ») : ces mouvements n'étaient écrits que dans le style
+   d'UNE saison ; une autre qui s'en servait restait figée hors de l'écran (confettis de l'anniversaire, cœurs de la Saint-Valentin,
+   mouettes de l'été). Ils vivent ici, communs à toutes les saisons. */
+@keyframes hab-vole{0%{transform:translate(0,0) scaleX(1)}25%{transform:translate(28vw,-60px) scaleX(1)}50%{transform:translate(56vw,20px) scaleX(-1)}75%{transform:translate(84vw,-40px) scaleX(-1)}100%{transform:translate(112vw,10px) scaleX(1)}}
+@keyframes hab-flotte{0%{transform:translate(0,0)}25%{transform:translate(28vw,-30px)}50%{transform:translate(56vw,30px)}75%{transform:translate(84vw,-20px)}100%{transform:translate(115vw,0)}}
+@keyframes hab-neige{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(30px,50vh) rotate(180deg)}100%{transform:translate(-20px,105vh) rotate(360deg)}}
+@keyframes hab-monte{0%{transform:translate(0,0) rotate(-4deg)}50%{transform:translate(24px,-55vh) rotate(5deg)}100%{transform:translate(-16px,-115vh) rotate(-4deg)}}
+@media (max-width:640px){header.top .hab-coin{width:80px;height:80px}}
+@media (prefers-reduced-motion:reduce){.hab i,.hab-abonne{animation:none!important}}
+/* téléphone (CyberBob, 01/11 : « quand on scrolle, le 2 ans gêne la lecture », « entre la platine et le contour droit du cadre général »,
+   puis « la lune devrait être plus grosse sur smartphone et dans le cadre également ») : l'objet-phare de la saison (CARTE) quitte le calque
+   fixe et se pose DANS le cadre de l'accueil, à droite de la platine, jusqu'au bord ; il défile avec la page */
+.hab-carte{display:none}
+@media (max-width:820px){.hab i.annonce,.hab i.boule,.hab i.lune,.hab i.soleil,.hab i.cupidon{display:none}
+ .r-chaine-in{position:relative}.hab-carte{display:block;position:absolute;top:18px;left:190px;right:16px;height:130px;background:center/contain no-repeat;pointer-events:none}
+ .hab-carte.anniversaire,.hab-carte.dixmille{background-image:var(--hab-annonce);filter:drop-shadow(0 0 16px rgba(255,210,63,.6))}
+ .hab-carte.halloween{background-image:var(--hab-lune);height:150px;top:8px;filter:drop-shadow(0 0 30px rgba(255,220,120,.8))}
+ .hab-carte.noel{background-image:var(--hab-sapin);height:160px;top:4px;filter:drop-shadow(0 0 16px rgba(74,222,128,.7))}
+ .hab-carte.ete{background-image:var(--hab-soleil);height:150px;top:8px;filter:drop-shadow(0 0 30px rgba(255,210,63,.7))}
+ .hab-carte.love{background-image:var(--hab-cupidon);height:150px;top:8px;filter:drop-shadow(0 0 20px rgba(255,111,168,.7))}}
+@media (max-width:640px){.hab-carte{left:140px;top:14px;height:110px}.hab-carte.halloween,.hab-carte.ete,.hab-carte.love{height:130px;top:6px}.hab-carte.noel{height:140px;top:0}}
+
+:root{--bleu:#5fd4ff;--rouge:#ff3b4e;--degrade:linear-gradient(90deg,#5fd4ff,#ffffff,#ff3b4e)}
+body{background:radial-gradient(900px 500px at 0% 0%,rgba(95,212,255,.32),transparent 60%),radial-gradient(900px 500px at 100% 100%,rgba(255,59,78,.3),transparent 60%),linear-gradient(160deg,#071a3a 0%,#0a1a3a 45%,#1a1050 75%,#3a0d22 100%);background-attachment:fixed}
+.hab.hab-noel i.flocon{width:14px;height:14px;top:-30px;opacity:.9;background-image:var(--hab-flocon);filter:drop-shadow(0 0 4px rgba(255,255,255,.8));animation:hab-neige 12s linear infinite}
+.hab.hab-noel i.flocon:nth-of-type(1){left:6%;animation-duration:11s}.hab.hab-noel i.flocon:nth-of-type(2){left:18%;animation-duration:15s;animation-delay:-4s;width:9px;height:9px}
+.hab.hab-noel i.flocon:nth-of-type(3){left:31%;animation-duration:13s;animation-delay:-8s;width:18px;height:18px}.hab.hab-noel i.flocon:nth-of-type(4){left:44%;animation-duration:17s;animation-delay:-2s}
+.hab.hab-noel i.flocon:nth-of-type(5){left:57%;animation-duration:12s;animation-delay:-10s;width:10px;height:10px}.hab.hab-noel i.flocon:nth-of-type(6){left:69%;animation-duration:16s;animation-delay:-6s;width:16px;height:16px}
+.hab.hab-noel i.flocon:nth-of-type(7){left:81%;animation-duration:14s;animation-delay:-12s}.hab.hab-noel i.flocon:nth-of-type(8){left:92%;animation-duration:18s;animation-delay:-1s;width:12px;height:12px}
+.hab.hab-noel i.flocon:nth-of-type(9){left:12%;animation-duration:19s;animation-delay:-15s;width:8px;height:8px}.hab.hab-noel i.flocon:nth-of-type(10){left:75%;animation-duration:13.5s;animation-delay:-7s;width:20px;height:20px}
+.hab.hab-noel i.flocon:nth-of-type(11){left:25%;animation-duration:16.5s;animation-delay:-11s;width:22px;height:22px}.hab.hab-noel i.flocon:nth-of-type(12){left:50%;animation-duration:14.5s;animation-delay:-3s;width:8px;height:8px}
+.hab.hab-noel i.flocon:nth-of-type(13){left:63%;animation-duration:20s;animation-delay:-9s;width:18px;height:18px}.hab.hab-noel i.flocon:nth-of-type(14){left:88%;animation-duration:12.5s;animation-delay:-5s;width:14px;height:14px}
+.hab.hab-noel .sol i.g{background-image:var(--hab-sapin);width:120px;height:150px;filter:drop-shadow(0 0 14px rgba(74,222,128,.8))}
+.hab.hab-noel .sol i.d{background-image:var(--hab-cadeau);filter:drop-shadow(0 0 14px rgba(255,59,78,.7))}
+.hab-abonne.noel{background-image:var(--hab-pere-noel);transform:translateY(-50%) rotate(-12deg)}
+header.top{border-color:#5fd4ff!important;box-shadow:0 8px 28px rgba(0,0,0,.45),0 0 22px rgba(95,212,255,.35)!important}
+header.top .hab-guirlande{position:absolute;left:0;right:0;top:0;height:56px;pointer-events:none;background:var(--hab-guirlande) left top/auto 100% repeat-x;animation:hab-clignote 2.4s ease-in-out infinite}
+header.top.hab-guirlande-on{padding-top:40px!important}     /* l'en-tête descend sous la guirlande, le menu reste lisible */
+@media (max-width:640px){header.top .hab-guirlande{height:30px}header.top.hab-guirlande-on{padding-top:22px!important}}
+@keyframes hab-clignote{0%,100%{opacity:1;filter:brightness(1)}50%{opacity:.75;filter:brightness(1.4)}}
+@media (max-width:640px){.hab.hab-noel i.flocon:nth-of-type(n+9){display:none}}
+@media (prefers-reduced-motion:reduce){header.top .hab-guirlande{animation:none}}
+
+/* 24/11/2026 (vérification téléphone de l'habillage 10 000) : ces règles étaient dans CSS_COMMUN, AVANT le style de la saison, qui les
+   écrasait (ballons restés à 70 px) ; et :nth-of-type compte aussi les 6 ballons, si bien que « n+9 » ne laissait que 2 confettis sur 14.
+   Ballons réduits, 8 confettis gardés (7e à 14e <i>), pour l'anniversaire comme pour les 10 000. */
+@media (max-width:640px){.hab.hab-anniversaire i.ballon,.hab.hab-dixmille i.ballon{width:40px!important;height:54px!important}
+ .hab.hab-anniversaire i.confetti:nth-of-type(n+15),.hab.hab-dixmille i.confetti:nth-of-type(n+15){display:none}}
+@media (max-width:640px){.hab-abonne,.hab-abonne.halloween,.hab-abonne.noel,.hab-abonne.ete,.hab-abonne.anniversaire,.hab-abonne.love,.hab-abonne.dixmille{width:52px;height:52px;margin-left:8px;animation:none}
+ .hab-abonne.ete{width:64px;height:32px}}
+:root{--hab-bandeau:url(/deco/habillage-noel-bandeau.webp);--hab-cadeau:url(/deco/habillage-noel-cadeau.webp);--hab-flocon:url(/deco/habillage-noel-flocon.webp);--hab-guirlande:url(/deco/habillage-noel-guirlande.webp);--hab-pere-noel:url(/deco/habillage-noel-pere-noel.webp);--hab-sapin:url(/deco/habillage-noel-sapin.webp)}
