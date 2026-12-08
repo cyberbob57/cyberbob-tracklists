@@ -1,6 +1,6 @@
 # CyberBob in The Mix — toutes les tracklists
 
-> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 199 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
+> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 200 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
 
 > CyberBob is an amateur French DJ. Free mixes and megamixes on YouTube; this file lists every mix with its full tracklist and exact timestamps.
 
@@ -8,6 +8,20 @@
 - Site : https://djcyberbob.com (anglais : https://djcyberbob.com/en/)
 - Tous les mix : https://djcyberbob.com/mix/
 - Flux RSS : https://djcyberbob.com/feed.xml — Agenda des sorties : https://djcyberbob.com/agenda.ics
+
+## Sandra Remix pour Danser - Maria Magdalena, Secret Land
+
+- Date : 2026-12-07 — Genre : Pop européenne et euro disco - années 80
+- Page : https://djcyberbob.com/m/HX2PLv-tsHc.html
+- Vidéo : https://www.youtube.com/watch?v=HX2PLv-tsHc
+
+0:00 Sandra - In the Heat of the Night
+3:38 Sandra - Around My Heart (Remix)
+6:06 Sandra - We'll Be Together (Single '89 Remix)
+8:31 Sandra - Everlasting Love (PWL 12\" Remix)
+11:01 Sandra - Heaven Can Wait (US Remix)
+13:31 Sandra - Secret Land ('99 Remix)
+15:52 Sandra - Maria Magdalena (Jr Caldera Remix / Radio Edit)
 
 ## Johnny Hallyday Remix Soirée Rock - Allumer le Feu
 
