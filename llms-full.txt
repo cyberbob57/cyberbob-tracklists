@@ -1,6 +1,6 @@
 # CyberBob in The Mix — toutes les tracklists
 
-> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 200 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
+> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 202 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
 
 > CyberBob is an amateur French DJ. Free mixes and megamixes on YouTube; this file lists every mix with its full tracklist and exact timestamps.
 
@@ -8,6 +8,22 @@
 - Site : https://djcyberbob.com (anglais : https://djcyberbob.com/en/)
 - Tous les mix : https://djcyberbob.com/mix/
 - Flux RSS : https://djcyberbob.com/feed.xml — Agenda des sorties : https://djcyberbob.com/agenda.ics
+
+## Pierre Bachelet Remix Soirée Nostalgie - Les Corons
+
+- Date : 2026-12-11 — Genre : Variété française - 70s-80s
+- Page : https://djcyberbob.com/m/PgTFU061HgM.html
+- Vidéo : https://www.youtube.com/watch?v=PgTFU061HgM
+
+0:00 Intro set nostalgie (DJ RICO Remix)
+0:38 Nicole Croisille - Telephone Moi (Redrums)
+2:41 Richard Cocciante - Je Chante (Redrums)
+5:19 Daniel Guichard - Mon Vieux (Redrums)
+8:05 Pierre Bachelet - Les Corons (DJ RICO Re Edit)
+10:57 Gilbert Becaud - Et Maintenant (Redrums)
+13:43 Marie Laforêt - Il a neigé sur yesterday (Redrums)
+16:20 Pierre Bachelet - Vingt Ans (Redrums)
+19:01 Outro set redrum (DJ RICO Remix)
 
 ## Sandra Remix pour Danser - Maria Magdalena, Secret Land
 
@@ -2832,6 +2848,21 @@
 22:59 Ced Club Edit - Si la vie demande ça (Soondclub Rework 2021)
 26:20 Elsa - Jour de neige (Absolut Bibiche Rework)
 30:45 Mylène Farmer - A tout jamais (Ced Rework)
+
+## French Mix Volume 8
+
+- Date : 2025-01-09
+- Page : https://djcyberbob.com/m/01MczYDY6Vw.html
+- Vidéo : https://www.youtube.com/watch?v=01MczYDY6Vw
+
+0:00 La Zarra - Tu t'en iras (Ced ReWork)
+4:19 Marie Flore - Mal barré (Ced ReWork)
+7:56 Clara Luciani - Le reste (Ced ReWork)
+11:50 Laurent Voulzy & Véronique Jannot - Désir, désir (Mod-j Remix)
+15:25 Thierry Pastor - Sur des musiques noires (Absolut Bibiche ReWork)
+19:01 Amine - J'Voulais (Ced ReWork)
+22:31 Michel Berger - Les Princes des villes (Ced ReWork)
+27:26 Fredericks, Goldman, Jones - A nos actes manqués (Ced ReWork)
 
 ## French Mix Volume 7
 
