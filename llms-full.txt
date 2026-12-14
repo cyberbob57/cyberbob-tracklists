@@ -1,6 +1,6 @@
 # CyberBob in The Mix — toutes les tracklists
 
-> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 203 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
+> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 204 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
 
 > CyberBob is an amateur French DJ. Free mixes and megamixes on YouTube; this file lists every mix with its full tracklist and exact timestamps.
 
@@ -8,6 +8,20 @@
 - Site : https://djcyberbob.com (anglais : https://djcyberbob.com/en/)
 - Tous les mix : https://djcyberbob.com/mix/
 - Flux RSS : https://djcyberbob.com/feed.xml — Agenda des sorties : https://djcyberbob.com/agenda.ics
+
+## Noël Remix pour Danser - Mariah Carey, Wham!
+
+- Date : 2026-12-14 — Genre : Christmas Pop / Dance Remix - Classiques de Noël des années 50 à 90
+- Page : https://djcyberbob.com/m/NePomEH4Nec.html
+- Vidéo : https://www.youtube.com/watch?v=NePomEH4Nec
+
+0:00 Michael Bublé - White Christmas (Dj Iván Santana remix)
+1:44 Band Aid - Do They Know It's Christmas (Dj Iván Santana remix)
+3:35 Mariah Carey - All I Want For Christmas Is You (Dj Iván Santana remix)
+5:52 Bobby Helms - Jingle Bell Rock (Dj Iván Santana remix)
+7:55 Jose Feliciano - Feliz Navidad (Dj Iván Santana remix)
+10:00 Christina Aguilera - The Christmas Song (Dj Iván Santana remix)
+12:08 Wham! - Last Christmas (Dj Iván Santana remix)
 
 ## Pierre Bachelet Remix Soirée Nostalgie - Les Corons
 
