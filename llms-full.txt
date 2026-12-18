@@ -1,6 +1,6 @@
 # CyberBob in The Mix — toutes les tracklists
 
-> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 204 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
+> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 205 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
 
 > CyberBob is an amateur French DJ. Free mixes and megamixes on YouTube; this file lists every mix with its full tracklist and exact timestamps.
 
@@ -8,6 +8,22 @@
 - Site : https://djcyberbob.com (anglais : https://djcyberbob.com/en/)
 - Tous les mix : https://djcyberbob.com/mix/
 - Flux RSS : https://djcyberbob.com/feed.xml — Agenda des sorties : https://djcyberbob.com/agenda.ics
+
+## Cloclo Remix pour Danser 🕺 - Alexandrie, Magnolias
+
+- Date : 2026-12-18 — Genre : Disco, variété française remixée - Années 70
+- Page : https://djcyberbob.com/m/T5JhYEoApyY.html
+- Vidéo : https://www.youtube.com/watch?v=T5JhYEoApyY
+
+0:00 Claude François - Le mal aimé (Laurent Pepper Remix)
+2:26 Claude François - Même si tu revenais (DJ Ludo Extended Edit Redrum)
+4:53 Claude François - Je vais à Rio (Labellevie Remix)
+7:27 Claude François - Douce Candy (David Kust Extended Remix)
+9:56 Claude François - Eve (mikeandtess Edit)
+12:18 Claude François - Laisse une chance à notre amour (Mindsoft-D Extended Rework)
+14:47 Claude François - Reste (Mindsoft-D Extended Edit)
+17:01 Claude François - Magnolias for Ever (Igor Blaska Remix)
+19:33 Claude François - Alexandrie, Alexandra (Igor Blaska Remix)
 
 ## Noël Remix pour Danser - Mariah Carey, Wham!
 
