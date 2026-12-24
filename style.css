@@ -1512,26 +1512,19 @@ header.top.hab-bandeau a.brand,header.top.hab-guirlande-on a.brand{position:rela
  .hab-carte.love{background-image:var(--hab-cupidon);height:150px;top:8px;filter:drop-shadow(0 0 20px rgba(255,111,168,.7))}}
 @media (max-width:640px){.hab-carte{left:140px;top:14px;height:110px}.hab-carte.halloween,.hab-carte.ete,.hab-carte.love{height:130px;top:6px}.hab-carte.noel{height:140px;top:0}}
 
-:root{--bleu:#5fd4ff;--rouge:#ff3b4e;--degrade:linear-gradient(90deg,#5fd4ff,#ffffff,#ff3b4e)}
-body{background:radial-gradient(900px 500px at 0% 0%,rgba(95,212,255,.32),transparent 60%),radial-gradient(900px 500px at 100% 100%,rgba(255,59,78,.3),transparent 60%),linear-gradient(160deg,#071a3a 0%,#0a1a3a 45%,#1a1050 75%,#3a0d22 100%);background-attachment:fixed}
-.hab.hab-noel i.flocon{width:14px;height:14px;top:-30px;opacity:.9;background-image:var(--hab-flocon);filter:drop-shadow(0 0 4px rgba(255,255,255,.8));animation:hab-neige 12s linear infinite}
-.hab.hab-noel i.flocon:nth-of-type(1){left:6%;animation-duration:11s}.hab.hab-noel i.flocon:nth-of-type(2){left:18%;animation-duration:15s;animation-delay:-4s;width:9px;height:9px}
-.hab.hab-noel i.flocon:nth-of-type(3){left:31%;animation-duration:13s;animation-delay:-8s;width:18px;height:18px}.hab.hab-noel i.flocon:nth-of-type(4){left:44%;animation-duration:17s;animation-delay:-2s}
-.hab.hab-noel i.flocon:nth-of-type(5){left:57%;animation-duration:12s;animation-delay:-10s;width:10px;height:10px}.hab.hab-noel i.flocon:nth-of-type(6){left:69%;animation-duration:16s;animation-delay:-6s;width:16px;height:16px}
-.hab.hab-noel i.flocon:nth-of-type(7){left:81%;animation-duration:14s;animation-delay:-12s}.hab.hab-noel i.flocon:nth-of-type(8){left:92%;animation-duration:18s;animation-delay:-1s;width:12px;height:12px}
-.hab.hab-noel i.flocon:nth-of-type(9){left:12%;animation-duration:19s;animation-delay:-15s;width:8px;height:8px}.hab.hab-noel i.flocon:nth-of-type(10){left:75%;animation-duration:13.5s;animation-delay:-7s;width:20px;height:20px}
-.hab.hab-noel i.flocon:nth-of-type(11){left:25%;animation-duration:16.5s;animation-delay:-11s;width:22px;height:22px}.hab.hab-noel i.flocon:nth-of-type(12){left:50%;animation-duration:14.5s;animation-delay:-3s;width:8px;height:8px}
-.hab.hab-noel i.flocon:nth-of-type(13){left:63%;animation-duration:20s;animation-delay:-9s;width:18px;height:18px}.hab.hab-noel i.flocon:nth-of-type(14){left:88%;animation-duration:12.5s;animation-delay:-5s;width:14px;height:14px}
-.hab.hab-noel .sol i.g{background-image:var(--hab-sapin);width:120px;height:150px;filter:drop-shadow(0 0 14px rgba(74,222,128,.8))}
-.hab.hab-noel .sol i.d{background-image:var(--hab-cadeau);filter:drop-shadow(0 0 14px rgba(255,59,78,.7))}
-.hab-abonne.noel{background-image:var(--hab-pere-noel);transform:translateY(-50%) rotate(-12deg)}
-header.top{border-color:#5fd4ff!important;box-shadow:0 8px 28px rgba(0,0,0,.45),0 0 22px rgba(95,212,255,.35)!important}
-header.top .hab-guirlande{position:absolute;left:0;right:0;top:0;height:56px;pointer-events:none;background:var(--hab-guirlande) left top/auto 100% repeat-x;animation:hab-clignote 2.4s ease-in-out infinite}
-header.top.hab-guirlande-on{padding-top:40px!important}     /* l'en-tête descend sous la guirlande, le menu reste lisible */
-@media (max-width:640px){header.top .hab-guirlande{height:30px}header.top.hab-guirlande-on{padding-top:22px!important}}
-@keyframes hab-clignote{0%,100%{opacity:1;filter:brightness(1)}50%{opacity:.75;filter:brightness(1.4)}}
-@media (max-width:640px){.hab.hab-noel i.flocon:nth-of-type(n+9){display:none}}
-@media (prefers-reduced-motion:reduce){header.top .hab-guirlande{animation:none}}
+:root{--bleu:#ffd23f;--rouge:#a855f7;--degrade:linear-gradient(90deg,#ffd23f,#ffffff,#a855f7)}
+body{background:radial-gradient(900px 500px at 0% 0%,rgba(255,210,63,.32),transparent 60%),radial-gradient(900px 500px at 100% 100%,rgba(168,85,247,.38),transparent 60%),linear-gradient(160deg,#120826 0%,#1a0a30 45%,#2e0f4a 75%,#3a2008 100%);background-attachment:fixed}
+.hab.hab-dixmille i.ballon{width:70px;height:95px;bottom:-110px;z-index:2;background-image:var(--hab-ballon);filter:drop-shadow(0 0 10px rgba(168,85,247,.6));animation:hab-monte 14s linear infinite}
+.hab.hab-dixmille i.ballon:nth-of-type(1){left:5%;animation-duration:15s}.hab.hab-dixmille i.ballon:nth-of-type(2){left:22%;animation-duration:19s;animation-delay:-7s;width:50px;height:68px}
+.hab.hab-dixmille i.ballon:nth-of-type(3){left:40%;animation-duration:17s;animation-delay:-12s}.hab.hab-dixmille i.ballon:nth-of-type(4){left:58%;animation-duration:21s;animation-delay:-3s;width:56px;height:76px}
+.hab.hab-dixmille i.ballon:nth-of-type(5){left:76%;animation-duration:16s;animation-delay:-9s}.hab.hab-dixmille i.ballon:nth-of-type(6){left:91%;animation-duration:23s;animation-delay:-15s;width:46px;height:62px}
+.hab.hab-dixmille i.confetti{width:22px;height:22px;top:-30px;opacity:.95;background-image:var(--hab-confetti);animation:hab-neige 9s linear infinite}
+.hab.hab-dixmille i.confetti:nth-of-type(n){left:calc(var(--k)*7%)}
+.hab.hab-dixmille i.annonce{left:8px;top:100px;width:min(300px,calc((100vw - 1248px) / 2 - 20px));height:auto;aspect-ratio:3/1;background-size:contain;background-repeat:no-repeat;z-index:1;background-image:var(--hab-annonce);filter:drop-shadow(0 0 24px rgba(255,210,63,.7));animation:hab-lueur 3s ease-in-out infinite}
+.hab.hab-dixmille i.boule{right:16px;top:92px;width:min(150px,calc((100vw - 1248px) / 2 - 32px));height:auto;aspect-ratio:1;background-size:contain;background-repeat:no-repeat;opacity:.9;z-index:1;background-image:var(--hab-boule);filter:drop-shadow(0 0 36px rgba(255,255,255,.7));animation:hab-lueur 2.4s ease-in-out infinite}
+@media (max-width:1447px){.hab.hab-dixmille i.boule{display:none}}
+.hab-abonne.dixmille{background-image:var(--hab-trophee);width:72px;height:72px}
+header.top{border-color:#ffd23f!important;box-shadow:0 8px 28px rgba(0,0,0,.45),0 0 22px rgba(168,85,247,.45)!important}
 
 /* 24/11/2026 (vérification téléphone de l'habillage 10 000) : ces règles étaient dans CSS_COMMUN, AVANT le style de la saison, qui les
    écrasait (ballons restés à 70 px) ; et :nth-of-type compte aussi les 6 ballons, si bien que « n+9 » ne laissait que 2 confettis sur 14.
@@ -1540,4 +1533,4 @@ header.top.hab-guirlande-on{padding-top:40px!important}     /* l'en-tête descen
  .hab.hab-anniversaire i.confetti:nth-of-type(n+15),.hab.hab-dixmille i.confetti:nth-of-type(n+15){display:none}}
 @media (max-width:640px){.hab-abonne,.hab-abonne.halloween,.hab-abonne.noel,.hab-abonne.ete,.hab-abonne.anniversaire,.hab-abonne.love,.hab-abonne.dixmille{width:52px;height:52px;margin-left:8px;animation:none}
  .hab-abonne.ete{width:64px;height:32px}}
-:root{--hab-bandeau:url(/deco/habillage-noel-bandeau.webp);--hab-cadeau:url(/deco/habillage-noel-cadeau.webp);--hab-flocon:url(/deco/habillage-noel-flocon.webp);--hab-guirlande:url(/deco/habillage-noel-guirlande.webp);--hab-pere-noel:url(/deco/habillage-noel-pere-noel.webp);--hab-sapin:url(/deco/habillage-noel-sapin.webp)}
+:root{--hab-annonce:url(/deco/habillage-dixmille-annonce.webp);--hab-ballon:url(/deco/habillage-dixmille-ballon.webp);--hab-bandeau:url(/deco/habillage-dixmille-bandeau.webp);--hab-boule:url(/deco/habillage-dixmille-boule.webp);--hab-confetti:url(/deco/habillage-dixmille-confetti.webp);--hab-trophee:url(/deco/habillage-dixmille-trophee.webp)}
