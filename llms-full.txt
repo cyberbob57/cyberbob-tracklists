@@ -1,6 +1,6 @@
 # CyberBob in The Mix — toutes les tracklists
 
-> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 208 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
+> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 209 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
 
 > CyberBob is an amateur French DJ. Free mixes and megamixes on YouTube; this file lists every mix with its full tracklist and exact timestamps.
 
@@ -8,6 +8,18 @@
 - Site : https://djcyberbob.com (anglais : https://djcyberbob.com/en/)
 - Tous les mix : https://djcyberbob.com/mix/
 - Flux RSS : https://djcyberbob.com/feed.xml — Agenda des sorties : https://djcyberbob.com/agenda.ics
+
+## Freestyle Année 80 en Voiture - Roxette, Talk Talk, Savage
+
+- Date : 2026-12-28
+- Page : https://djcyberbob.com/m/PPrT1vf20Xw.html
+- Vidéo : https://www.youtube.com/watch?v=PPrT1vf20Xw
+
+0:00 Spending My Time (Freestyle Exclusive Extended Mix) - Roxette
+1:53 Its My Life (Freestyle Mix) Ok - Talk Talk
+3:51 Shes Like The Wind (Freestyle Club Mix) - Patrick Swayze
+5:45 Losing My Religion(This Is FunkMix) - Freestyle Remix Vol.1 - R.e.m
+7:59 Dont Cry Tonight (Freestyle Extended Mix) - Savage
 
 ## Tubes Français Réveillon - Bon Entendeur, Sinsemilia
 
