@@ -1,6 +1,6 @@
 # CyberBob in The Mix — toutes les tracklists
 
-> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 209 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
+> CyberBob est un DJ amateur français (Moselle). Mix et megamix gratuits sur YouTube : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce fichier donne, pour chacun des 210 mix, la tracklist titre par titre avec la minute exacte ; chaque page du site mène à la vidéo à cette minute.
 
 > CyberBob is an amateur French DJ. Free mixes and megamixes on YouTube; this file lists every mix with its full tracklist and exact timestamps.
 
@@ -8,6 +8,18 @@
 - Site : https://djcyberbob.com (anglais : https://djcyberbob.com/en/)
 - Tous les mix : https://djcyberbob.com/mix/
 - Flux RSS : https://djcyberbob.com/feed.xml — Agenda des sorties : https://djcyberbob.com/agenda.ics
+
+## Niagara Le Mix Nouvel An - Tchiki Boum, L'Amour à la Plage
+
+- Date : 2027-01-01
+- Page : https://djcyberbob.com/m/cwtZV4Ce7EA.html
+- Vidéo : https://www.youtube.com/watch?v=cwtZV4Ce7EA
+
+0:00 Quand La Ville Dort (Version Longue) - Niagara
+2:55 Je Dois M'en Aller (DJ RICO Club Edit) - Niagara
+5:12 Tchiki Boum (DJ RICO Re Edit 2) - Niagara
+7:36 Assez ! (DJ RICO Re Edit) - Niagara
+9:41 L'amour à La Plage (DJ RICO New Disco Edit 2) - Niagara
 
 ## Freestyle Année 80 en Voiture - Roxette, Talk Talk, Savage
 

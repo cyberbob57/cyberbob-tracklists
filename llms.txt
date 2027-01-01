@@ -1,6 +1,6 @@
 # CyberBob in The Mix
 
-> CyberBob est un DJ amateur français. Sur sa chaîne YouTube et sur ce site, il publie des mix et des megamix gratuits : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce site donne la tracklist de 209 mix : chaque titre mène à sa minute exacte.
+> CyberBob est un DJ amateur français. Sur sa chaîne YouTube et sur ce site, il publie des mix et des megamix gratuits : variété française, années 80 et 90, disco, italo, remix. Un nouveau mix chaque lundi (international) et chaque vendredi (français). Ce site donne la tracklist de 210 mix : chaque titre mène à sa minute exacte.
 
 > CyberBob is an amateur French DJ. On his YouTube channel and this site he publishes free mixes and megamixes: French pop, 80s and 90s hits, disco, Italo disco, remixes. A new mix every Monday (international) and Friday (French).
 
@@ -24,7 +24,7 @@ Une page par remixeur : qui il est, et tous ses remix passés dans les mix, à l
 
 - [KaktuZ](https://djcyberbob.com/r/kaktuz.html) : 49 remix dans 9 mix
 - [Ced](https://djcyberbob.com/r/ced.html) : 45 remix dans 14 mix
-- [DJ RICO](https://djcyberbob.com/r/dj-rico.html) : 39 remix dans 12 mix
+- [DJ RICO](https://djcyberbob.com/r/dj-rico.html) : 43 remix dans 13 mix
 - [Stef Konstan](https://djcyberbob.com/r/stef-konstan.html) : 33 remix dans 9 mix
 - [Igor Blaska](https://djcyberbob.com/r/igor-blaska.html) : 25 remix dans 4 mix
 - [DJ Iván Santana](https://djcyberbob.com/r/dj-ivan-santana.html) : 24 remix dans 9 mix
